@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оставить заявку — DesignNow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Design<span>Now</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Главная</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="about.html">Обо мне</a>
+        <a href="services.html">Услуги</a>
+        <a href="pricing.html">Цены</a>
+        <a href="how-to-order.html">Как заказать</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="order.html" class="active btn btn-primary" style="padding:10px 20px">Заказать</a>
+      </nav>
+      <div class="burger" id="burger"><span></span><span></span><span></span></div>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:120px">
+    <div class="container">
+      <h1 class="section-title">Оставить заявку</h1>
+      <p class="section-desc">Опишите задачу, прикрепите файлы — рассчитаю стоимость и сроки за 2 часа</p>
+
+      <div class="grid" style="grid-template-columns:1fr 1.2fr;align-items:start">
+        <div class="fade-in">
+          <h3 style="font-size:1.3rem;margin-bottom:16px">Как проходит работа</h3>
+          <p style="color:var(--text-dim);margin-bottom:24px;line-height:1.8">1. Вы оставляете заявку и прикладываете план помещения или фото.<br>
+             2. Я изучаю задачу, задаю уточняющие вопросы, называю точную стоимость и сроки.<br>
+             3. После согласования и предоплаты приступаю к работе.<br>
+             4. Вы получаете 3D-визуализацию, правки, чертежи.</p>
+          <ul style="display:flex;flex-direction:column;gap:12px">
+            <li style="display:flex;align-items:center;gap:10px;color:var(--text-dim)"><span style="color:var(--accent);font-weight:bold">✓</span> Фиксированная цена без скрытых платежей</li>
+            <li style="display:flex;align-items:center;gap:10px;color:var(--text-dim)"><span style="color:var(--accent);font-weight:bold">✓</span> 2 пакета правок бесплатно</li>
+            <li style="display:flex;align-items:center;gap:10px;color:var(--text-dim)"><span style="color:var(--accent);font-weight:bold">✓</span> Сроки в договоре</li>
+            <li style="display:flex;align-items:center;gap:10px;color:var(--text-dim)"><span style="color:var(--accent);font-weight:bold">✓</span> Исходники по запросу</li>
+          </ul>
+        </div>
+
+        <!-- ⚠️ ЗАМЕНИТЕ YOUR_FORM_ID НА ВАШ ID ИЗ FORMSPREE -->
+        <form class="form fade-in" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" enctype="multipart/form-data">
+          <div class="form-group">
+            <label for="name">Ваше имя *</label>
+            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+          </div>
+          <div class="form-group">
+            <label for="city">Город</label>
+            <input type="text" id="city" name="city" placeholder="Москва">
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон *</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 000-00-00" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="mail@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="type">Тип помещения</label>
+            <select id="type" name="type">
+              <option value="kitchen">Кухня</option>
+              <option value="living">Гостиная</option>
+              <option value="bedroom">Спальня</option>
+              <option value="bathroom">Ванная комната</option>
+              <option value="nursery">Детская</option>
+              <option value="full">Квартира целиком</option>
+              <option value="other">Другое</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="area">Площадь (м²)</label>
+            <input type="text" id="area" name="area" placeholder="например, 24">
+          </div>
+          <div class="form-group">
+            <label for="budget">Бюджет на проект</label>
+            <input type="text" id="budget" name="budget" placeholder="например, 25 000 ₽">
+          </div>
+          <div class="form-group">
+            <label for="deadline">Желаемые сроки</label>
+            <input type="text" id="deadline" name="deadline" placeholder="например, 2 недели">
+          </div>
+          <div class="form-group">
+            <label for="message">Описание задачи *</label>
+            <textarea id="message" name="message" placeholder="Пожелания по стилю, материалам, особые требования..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label>Прикрепите файлы</label>
+            <label class="file-upload">
+              <input type="file" name="attachment" multiple accept=".jpg,.jpeg,.png,.pdf,.dwg,.skp,.zip">
+              <div class="file-upload-icon">📎</div>
+              <p>Нажмите или перетащите файлы</p>
+              <small>План помещения, фото, референсы (до 10 МБ)</small>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><h3>Design<span style="color:var(--text-muted)">Now</span></h3><p>Профессиональная визуализация интерьеров.</p><div class="social-links"><a href="#" title="VK">VK</a><a href="#" title="3ds Max">MX</a></div></div>
+        <div><h4>Навигация</h4><div class="footer-links"><a href="index.html">Главная</a><a href="portfolio.html">Портфолио</a><a href="about.html">Обо мне</a><a href="services.html">Услуги</a></div></div>
+        <div><h4>Информация</h4><div class="footer-links"><a href="pricing.html">Цены</a><a href="how-to-order.html">Как заказать</a><a href="reviews.html">Отзывы</a><a href="contacts.html">Контакты</a></div></div>
+        <div><h4>Контакты</h4><div class="footer-links"><a href="tel:+79001234567">+7 (900) 123-45-67</a><a href="mailto:info@designnow.ru">info@designnow.ru</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 DesignNow. Все права защищены.</p></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

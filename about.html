@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне — DesignNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Design<span>Now</span></a>
+            <nav class="nav" id="nav">
+                <a href="index.html">Главная</a>
+                <a href="portfolio.html">Портфолио</a>
+                <a href="about.html" class="active">Обо мне</a>
+                <a href="services.html">Услуги</a>
+                <a href="pricing.html">Цены</a>
+                <a href="how-to-order.html">Как заказать</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="order.html" class="btn btn-primary" style="padding:10px 20px">Заказать</a>
+            </nav>
+            <div class="burger" id="burger"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top:120px">
+        <div class="container">
+            <h1 class="section-title">Обо мне</h1>
+            <p class="section-desc">Знакомство с дизайнером и подходом к работе</p>
+
+            <div class="grid" style="grid-template-columns:1fr 1.2fr;align-items:start">
+                <div class="card fade-in" style="aspect-ratio:4/5;background:var(--bg-alt);display:flex;align-items:center;justify-content:center">
+                    <span style="color:var(--text-muted);font-size:3rem">👤</span>
+                </div>
+                <div class="fade-in">
+                    <h3 style="font-size:1.5rem;margin-bottom:20px">Привет, я основатель DesignNow</h3>
+                    <p style="color:var(--text-dim);margin-bottom:16px">Занимаюсь проектированием и фотореалистичной визуализацией интерьеров более 5 лет. Моя специализация — кухни и жилые пространства в квартирах.</p>
+                    <p style="color:var(--text-dim);margin-bottom:16px">Работаю в профессиональных программах: 3ds Max, Corona Renderer, SketchUp, AutoCAD. Создаю не только красивые картинки, но и детальные рабочие чертежи.</p>
+                    <p style="color:var(--text-dim);margin-bottom:24px">Каждый проект — это уникальная история. Внимательно слушаю клиента, изучаю пространство и создаю решения, которые сочетают эстетику, функциональность и комфорт.</p>
+                    <div style="display:flex;gap:40px;padding-top:24px;border-top:1px solid var(--border)">
+                        <div><strong style="font-size:1.8rem;color:var(--accent)">150+</strong><br><span style="color:var(--text-muted);font-size:0.9rem">Проектов</span></div>
+                        <div><strong style="font-size:1.8rem;color:var(--accent)">5+</strong><br><span style="color:var(--text-muted);font-size:0.9rem">Лет опыта</span></div>
+                        <div><strong style="font-size:1.8rem;color:var(--accent)">100%</strong><br><span style="color:var(--text-muted);font-size:0.9rem">Совпадение с рендером</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают меня</h2>
+            <div class="grid">
+                <div class="card fade-in"><h3>🎯 Точность деталей</h3><p>Прорабатываю каждый элемент: от розеток до текстуры материалов. Визуализация на 100% совпадает с результатом.</p></div>
+                <div class="card fade-in"><h3>⏱️ Соблюдение сроков</h3><p>Чётко соблюдаю договорённости. Если говорю, что проект будет готов через 7 дней — он будет готов через 7 дней.</p></div>
+                <div class="card fade-in"><h3>💰 Прозрачные цены</h3><p>Фиксированная стоимость без скрытых платежей. Никаких доплат за «неучтённые» правки в рамках ТЗ.</p></div>
+                <div class="card fade-in"><h3>🤝 Индивидуальный подход</h3><p>Не работаю по шаблонам. Каждый проект создаётся с нуля под ваши потребности и бюджет.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><h3>Design<span style="color:var(--text-muted)">Now</span></h3><p>Профессиональная визуализация интерьеров.</p><div class="social-links"><a href="#" title="VK">VK</a><a href="#" title="3ds Max">MX</a></div></div>
+                <div><h4>Навигация</h4><div class="footer-links"><a href="index.html">Главная</a><a href="portfolio.html">Портфолио</a><a href="about.html">Обо мне</a><a href="services.html">Услуги</a></div></div>
+                <div><h4>Информация</h4><div class="footer-links"><a href="pricing.html">Цены</a><a href="how-to-order.html">Как заказать</a><a href="reviews.html">Отзывы</a><a href="contacts.html">Контакты</a></div></div>
+                <div><h4>Контакты</h4><div class="footer-links"><a href="tel:+79001234567">+7 (900) 123-45-67</a><a href="mailto:info@designnow.ru">info@designnow.ru</a></div></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 DesignNow. Все права защищены.</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
